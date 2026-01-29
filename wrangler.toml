@@ -1,0 +1,6 @@
+name = "doom-proxy"
+main = "src/index.js"
+compatibility_date = "2026-01-28"
+
+# optional: if you want a stable URL like doom-proxy.toddkirschman.workers.dev
+# Cloudflare will assign it automatically on first deploy
